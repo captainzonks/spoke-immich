@@ -7,8 +7,8 @@ README.md - spoke-immich module documentation
 Description: Immich self-hosted photo/video management Spoke module
 Author: Matt Barham
 Created: 2026-02-13
-Modified: 2026-04-23
-Version: 1.0.1
+Modified: 2026-12-21
+Version: 1.0.2
 ==============================================================================
 Document Type: Reference
 Audience: Developer
@@ -51,8 +51,8 @@ docker compose up -d
 | `IMMICH_VERSION`                | `v3.1.0`                                                            | Immich version tag     |
 | `IMMICH_SERVER_IMAGE`           | `ghcr.io/immich-app/immich-server:v3.1.0`                           | Server image           |
 | `IMMICH_MACHINE_LEARNING_IMAGE` | `ghcr.io/immich-app/immich-machine-learning:v3.1.0`                 | ML image               |
-| `IMMICH_POSTGRES_VERSION`       | `18-vectorchord1.1.1-pgvector0.8.5`                                 | Postgres version tag   |
-| `IMMICH_POSTGRES_IMAGE`         | `ghcr.io/immich-app/postgres:18-vectorchord1.1.1-pgvector0.8.5`     | Postgres image         |
+| `IMMICH_POSTGRES_VERSION`       | `18-vectorchord1.1.1-pgvector0.8.7`                                 | Postgres version tag   |
+| `IMMICH_POSTGRES_IMAGE`         | `ghcr.io/immich-app/postgres:18-vectorchord1.1.1-pgvector0.8.7`     | Postgres image         |
 | `IMMICH_REDIS_VERSION`          | `9`                                                                  | Valkey version tag     |
 | `IMMICH_REDIS_IMAGE`            | `docker.io/valkey/valkey:9`                                          | Valkey/Redis image     |
 | `IMMICH_SERVER_IP`              | `192.168.35.28`                                                      | Server static IP       |
