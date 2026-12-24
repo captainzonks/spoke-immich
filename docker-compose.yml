@@ -4,8 +4,8 @@
 # Description: Self-hosted photo and video management platform
 # Author: Matt Barham
 # Created: 2026-02-13
-# Modified: 2026-04-21
-# Version: 1.1.1
+# Modified: 2026-12-24
+# Version: 1.2.0
 # Host: Your Server
 # ==============================================================================
 # Component: module: immich
@@ -128,6 +128,7 @@ services:
     volumes:
       - ${IMMICH_UPLOAD_DIR}:/data:rw
       - ${IMMICH_LIBRARY_DIR}:/library:rw
+      - ${IMMICH_CACHE_DIR}:/cache:rw
       - ${LOCALTIME}:/etc/localtime:ro
 
     tmpfs:
